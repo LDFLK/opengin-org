@@ -47,5 +47,6 @@
 
 # AKD's latest data in 2026
 ./orgchart -data "$(pwd)/data/people/Anura Kumara Dissanayake/2026-04-21/" -type person
+./orgchart -data "$(pwd)/data/orgchart/Anura Kumara Dissanayake/2026-12-07/" -type organisation
 
 
